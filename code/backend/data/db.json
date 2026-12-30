@@ -1,0 +1,3305 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Plain Maggi",
+      "price": 50,
+      "category": "Maggi Specials",
+      "station": "Maggi Counter",
+      "veg": true,
+      "available": true,
+      "description": "Classic hot & comforting Maggi noodles.",
+      "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Masala Maggi",
+      "price": 60,
+      "category": "Maggi Specials",
+      "station": "Maggi Counter",
+      "veg": true,
+      "available": true,
+      "description": "Extra spiced masala Maggi tossed fresh.",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Vegetable Maggi",
+      "price": 70,
+      "category": "Maggi Specials",
+      "station": "Maggi Counter",
+      "veg": true,
+      "available": true,
+      "description": "Loaded with crisp garden veggies & masala.",
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Egg Maggi",
+      "price": 80,
+      "category": "Maggi Specials",
+      "station": "Maggi Counter",
+      "veg": false,
+      "available": true,
+      "description": "Scrambled egg tossed with signature masala Maggi.",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Cheese Maggi",
+      "price": 90,
+      "category": "Maggi Specials",
+      "station": "Maggi Counter",
+      "veg": true,
+      "available": true,
+      "description": "Creamy melted cheese over steaming masala Maggi.",
+      "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Boiled Egg",
+      "price": 20,
+      "category": "Eggs & Sides",
+      "station": "Hot Kitchen",
+      "veg": false,
+      "available": true,
+      "description": "Freshly boiled egg served with salt & pepper.",
+      "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 7,
+      "name": "Omelette",
+      "price": 50,
+      "category": "Eggs & Sides",
+      "station": "Hot Kitchen",
+      "veg": false,
+      "available": true,
+      "description": "Fluffy masala omelette cooked to order.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Half Fry",
+      "price": 50,
+      "category": "Eggs & Sides",
+      "station": "Hot Kitchen",
+      "veg": false,
+      "available": true,
+      "description": "Sunny-side up half fry with cracked pepper.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 9,
+      "name": "Egg Bhurji",
+      "price": 80,
+      "category": "Eggs & Sides",
+      "station": "Hot Kitchen",
+      "veg": false,
+      "available": true,
+      "description": "Spicy Indian-style scrambled eggs with onions & herbs.",
+      "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 10,
+      "name": "Single Pav",
+      "price": 5,
+      "category": "Eggs & Sides",
+      "station": "Hot Kitchen",
+      "veg": true,
+      "available": true,
+      "description": "Soft butter-toasted pav.",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 11,
+      "name": "Salted Fries",
+      "price": 70,
+      "category": "Fries",
+      "station": "Fryer",
+      "veg": true,
+      "available": true,
+      "description": "Golden crispy fries lightly dusted with sea salt.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 12,
+      "name": "Peri Peri Fries",
+      "price": 80,
+      "category": "Fries",
+      "station": "Fryer",
+      "veg": true,
+      "available": true,
+      "description": "Crispy fries tossed in fiery peri peri spice.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 13,
+      "name": "Tea",
+      "price": 15,
+      "category": "Tea & Coffee",
+      "station": "Beverages",
+      "veg": true,
+      "available": true,
+      "description": "Hot freshly brewed cutting chai.",
+      "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 14,
+      "name": "Hot Coffee",
+      "price": 30,
+      "category": "Tea & Coffee",
+      "station": "Beverages",
+      "veg": true,
+      "available": true,
+      "description": "Rich aromatic hot cafe coffee.",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 15,
+      "name": "Cold Coffee",
+      "price": 60,
+      "category": "Tea & Coffee",
+      "station": "Beverages",
+      "veg": true,
+      "available": true,
+      "description": "Chilled blended classic cold coffee.",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 16,
+      "name": "Cold Coffee with Ice Cream",
+      "price": 70,
+      "category": "Tea & Coffee",
+      "station": "Beverages",
+      "veg": true,
+      "available": true,
+      "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 17,
+      "name": "Thick Cold Coffee",
+      "price": 80,
+      "category": "Tea & Coffee",
+      "station": "Beverages",
+      "veg": true,
+      "available": true,
+      "description": "Extra creamy, rich thick cold coffee shake.",
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 18,
+      "name": "Veg Manchow Soup",
+      "price": 89,
+      "halfPrice": 89,
+      "fullPrice": 149,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": true,
+      "available": true,
+      "description": "Soy-garlic broth, finely diced veggies, crispy noodles",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 19,
+      "name": "Hot & Sour Veg Soup",
+      "price": 99,
+      "halfPrice": 99,
+      "fullPrice": 159,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": true,
+      "available": true,
+      "description": "Tangy chili-vinegar broth, mushrooms, cabbage, tofu",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 20,
+      "name": "Sweet Corn Veg Soup",
+      "price": 89,
+      "halfPrice": 89,
+      "fullPrice": 149,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": true,
+      "available": true,
+      "description": "Velvety corn kernel broth, spring onions",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 21,
+      "name": "Lemon Coriander Soup",
+      "price": 99,
+      "halfPrice": 99,
+      "fullPrice": 159,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": true,
+      "available": true,
+      "description": "Light clear broth, fresh cilantro, bok choy, lime",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 22,
+      "name": "Chicken Manchow Soup",
+      "price": 109,
+      "halfPrice": 109,
+      "fullPrice": 179,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": false,
+      "available": true,
+      "description": "Hearty chicken soy-garlic broth topped with crispy noodles",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 23,
+      "name": "Hot & Sour Chicken Soup",
+      "price": 119,
+      "halfPrice": 119,
+      "fullPrice": 189,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": false,
+      "available": true,
+      "description": "Tangy spicy chicken soup with mushrooms & herbs",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 24,
+      "name": "Chicken Sweet Corn Soup",
+      "price": 109,
+      "halfPrice": 109,
+      "fullPrice": 179,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": false,
+      "available": true,
+      "description": "Classic velvety sweet corn soup with shredded chicken",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 25,
+      "name": "Lung Fung Chicken Soup",
+      "price": 129,
+      "halfPrice": 129,
+      "fullPrice": 199,
+      "category": "Soups",
+      "station": "Wok & Soup",
+      "veg": false,
+      "available": true,
+      "description": "Rich thick chicken broth with egg ribbons & veggies",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 26,
+      "name": "Veg Manchurian (Dry/Gravy)",
+      "price": 129,
+      "halfPrice": 129,
+      "fullPrice": 219,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": true,
+      "available": true,
+      "description": "Crispy veggie dumplings tossed in soy-garlic sauce",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 27,
+      "name": "Chilli Paneer (Dry/Gravy)",
+      "price": 149,
+      "halfPrice": 149,
+      "fullPrice": 249,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": true,
+      "available": true,
+      "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 28,
+      "name": "Crispy Chilli Baby Corn",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 229,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": true,
+      "available": true,
+      "description": "Crunchy golden baby corn glazed in spicy garlic sauce",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 29,
+      "name": "Veg Spring Rolls (2/4 pcs)",
+      "price": 119,
+      "halfPrice": 119,
+      "fullPrice": 199,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": true,
+      "available": true,
+      "description": "Golden crisp rolls stuffed with wok-tossed veggies",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 30,
+      "name": "Honey Chilli Potato",
+      "price": 129,
+      "halfPrice": 129,
+      "fullPrice": 209,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": true,
+      "available": true,
+      "description": "Crispy potato fingers tossed in sweet & spicy sesame glaze",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 31,
+      "name": "Chicken Manchurian",
+      "price": 159,
+      "halfPrice": 159,
+      "fullPrice": 259,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": false,
+      "available": true,
+      "description": "Juicy chicken bites in signature Indo-Chinese Manchurian sauce",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 32,
+      "name": "Chilli Chicken (Dry/Gravy)",
+      "price": 169,
+      "halfPrice": 169,
+      "fullPrice": 279,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": false,
+      "available": true,
+      "description": "Classic spicy chilli chicken with capsicum & spring onions",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 33,
+      "name": "Chicken 65 / Dragon Chicken",
+      "price": 179,
+      "halfPrice": 179,
+      "fullPrice": 289,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": false,
+      "available": true,
+      "description": "Fiery wok-tossed chicken strips with cashews & red chillies",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 34,
+      "name": "Chicken Lollipop (3/6 pcs)",
+      "price": 189,
+      "halfPrice": 189,
+      "fullPrice": 309,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": false,
+      "available": true,
+      "description": "Crispy spiced chicken drumettes served with Schezwan dip",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 35,
+      "name": "Chicken Spring Rolls",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 239,
+      "category": "Starters",
+      "station": "Wok & Starters",
+      "veg": false,
+      "available": true,
+      "description": "Crispy spring rolls filled with savoury spiced chicken",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 36,
+      "name": "Veg Hakka Noodles",
+      "price": 129,
+      "halfPrice": 129,
+      "fullPrice": 219,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": true,
+      "available": true,
+      "description": "Classic wok-tossed julienned veggies & light soy",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 37,
+      "name": "Schezwan Veg Noodles",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 239,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": true,
+      "available": true,
+      "description": "Fiery house chili paste, toasted garlic",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 38,
+      "name": "Burnt Garlic Veg Noodles",
+      "price": 149,
+      "halfPrice": 149,
+      "fullPrice": 249,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": true,
+      "available": true,
+      "description": "Fragrant golden garlic oil, scallions",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 39,
+      "name": "Triple Schezwan Veg Noodles",
+      "price": 169,
+      "halfPrice": 169,
+      "fullPrice": 289,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": true,
+      "available": true,
+      "description": "Noodles, fried rice, crispy bits & gravy",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 40,
+      "name": "Egg Hakka Noodles",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 239,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": false,
+      "available": true,
+      "description": "Wok-tossed noodles with egg, veggies & soy",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 41,
+      "name": "Chicken Hakka Noodles",
+      "price": 159,
+      "halfPrice": 159,
+      "fullPrice": 269,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": false,
+      "available": true,
+      "description": "Street-style wok-tossed chicken Hakka noodles",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 42,
+      "name": "Schezwan Chicken Noodles",
+      "price": 169,
+      "halfPrice": 169,
+      "fullPrice": 289,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": false,
+      "available": true,
+      "description": "Chicken noodles tossed in fiery house Schezwan sauce",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 43,
+      "name": "Triple Schezwan Chicken Noodles",
+      "price": 199,
+      "halfPrice": 199,
+      "fullPrice": 329,
+      "category": "Noodles",
+      "station": "Wok & Noodles",
+      "veg": false,
+      "available": true,
+      "description": "Chicken noodles, fried rice, crispy bits & gravy",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 44,
+      "name": "Veg Fried Rice",
+      "price": 129,
+      "halfPrice": 129,
+      "fullPrice": 209,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": true,
+      "available": true,
+      "description": "Long-grain rice, fine diced veggies, scallions",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 45,
+      "name": "Schezwan Veg Fried Rice",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 229,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": true,
+      "available": true,
+      "description": "Spicy red chili-garlic toss",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 46,
+      "name": "Burnt Garlic Veg Fried Rice",
+      "price": 149,
+      "halfPrice": 149,
+      "fullPrice": 249,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": true,
+      "available": true,
+      "description": "Aromatic garlic-infused rice",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 47,
+      "name": "Triple Schezwan Veg Rice",
+      "price": 169,
+      "halfPrice": 169,
+      "fullPrice": 279,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": true,
+      "available": true,
+      "description": "Fried rice, noodles, crispy bits & gravy",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 48,
+      "name": "Egg Fried Rice",
+      "price": 139,
+      "halfPrice": 139,
+      "fullPrice": 229,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": false,
+      "available": true,
+      "description": "Wok-tossed long-grain rice with scrambled egg",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 49,
+      "name": "Chicken Fried Rice",
+      "price": 159,
+      "halfPrice": 159,
+      "fullPrice": 259,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": false,
+      "available": true,
+      "description": "Classic chicken fried rice with spring onions",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 50,
+      "name": "Schezwan Chicken Fried Rice",
+      "price": 169,
+      "halfPrice": 169,
+      "fullPrice": 279,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": false,
+      "available": true,
+      "description": "Spicy red chili-garlic chicken fried rice",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 51,
+      "name": "Triple Schezwan Chicken Rice",
+      "price": 189,
+      "halfPrice": 189,
+      "fullPrice": 319,
+      "category": "Rice",
+      "station": "Wok & Rice",
+      "veg": false,
+      "available": true,
+      "description": "Fried rice, noodles, crispy bits & chicken gravy",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "seats": 6,
+      "status": "Bill requested",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 2,
+      "seats": 4,
+      "status": "Available",
+      "waiter": "Priya Sharma",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 3,
+      "seats": 4,
+      "status": "Available",
+      "waiter": "Rahul Singh",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 4,
+      "seats": 6,
+      "status": "Available",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 5,
+      "seats": 4,
+      "status": "Available",
+      "waiter": "Priya Sharma",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 6,
+      "seats": 4,
+      "status": "Available",
+      "waiter": "Rahul Singh",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 7,
+      "seats": 6,
+      "status": "Ordering",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 8,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Priya Sharma",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 9,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Rahul Singh",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 10,
+      "seats": 6,
+      "status": "Ordering",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 11,
+      "seats": 4,
+      "status": "Bill requested",
+      "waiter": "Priya Sharma",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 12,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Rahul Singh",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 13,
+      "seats": 6,
+      "status": "Ordering",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 14,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Priya Sharma",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 15,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Rahul Singh",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 16,
+      "seats": 6,
+      "status": "Bill requested",
+      "waiter": "Arjun Patel",
+      "floor": "Ground Floor"
+    },
+    {
+      "id": 17,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Priya Sharma",
+      "floor": "First Floor"
+    },
+    {
+      "id": 18,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Rahul Singh",
+      "floor": "First Floor"
+    },
+    {
+      "id": 19,
+      "seats": 6,
+      "status": "Ordering",
+      "waiter": "Arjun Patel",
+      "floor": "First Floor"
+    },
+    {
+      "id": 20,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Priya Sharma",
+      "floor": "First Floor"
+    },
+    {
+      "id": 21,
+      "seats": 4,
+      "status": "Bill requested",
+      "waiter": "Rahul Singh",
+      "floor": "First Floor"
+    },
+    {
+      "id": 22,
+      "seats": 6,
+      "status": "Ordering",
+      "waiter": "Arjun Patel",
+      "floor": "First Floor"
+    },
+    {
+      "id": 23,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Priya Sharma",
+      "floor": "First Floor"
+    },
+    {
+      "id": 24,
+      "seats": 4,
+      "status": "Dining",
+      "waiter": "Rahul Singh",
+      "floor": "First Floor"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1042,
+      "table": 7,
+      "items": [
+        {
+          "food": {
+            "id": 5,
+            "name": "Cheese Maggi",
+            "price": 90,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Creamy melted cheese over steaming masala Maggi.",
+            "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": "",
+          "prep": "New"
+        },
+        {
+          "food": {
+            "id": 15,
+            "name": "Cold Coffee",
+            "price": 60,
+            "category": "Tea & Coffee",
+            "station": "Beverages",
+            "veg": true,
+            "available": true,
+            "description": "Chilled blended classic cold coffee.",
+            "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": "",
+          "prep": "New"
+        }
+      ],
+      "status": "New",
+      "paid": 0,
+      "time": "2026-12-29T07:32:43.204Z"
+    },
+    {
+      "id": 1043,
+      "table": 8,
+      "items": [
+        {
+          "food": {
+            "id": 27,
+            "name": "Chilli Paneer (Dry/Gravy)",
+            "price": 149,
+            "halfPrice": 149,
+            "fullPrice": 249,
+            "category": "Starters",
+            "station": "Wok & Starters",
+            "veg": true,
+            "available": true,
+            "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 2,
+          "note": "Extra spicy, please"
+        },
+        {
+          "food": {
+            "id": 16,
+            "name": "Cold Coffee with Ice Cream",
+            "price": 70,
+            "category": "Tea & Coffee",
+            "station": "Beverages",
+            "veg": true,
+            "available": true,
+            "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+            "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "Preparing",
+      "paid": 0,
+      "time": "2026-12-29T07:29:43.213Z"
+    },
+    {
+      "id": 1044,
+      "table": 9,
+      "items": [
+        {
+          "food": {
+            "id": 37,
+            "name": "Schezwan Veg Noodles",
+            "price": 139,
+            "halfPrice": 139,
+            "fullPrice": 239,
+            "category": "Noodles",
+            "station": "Wok & Noodles",
+            "veg": true,
+            "available": true,
+            "description": "Fiery house chili paste, toasted garlic",
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 14,
+            "name": "Hot Coffee",
+            "price": 30,
+            "category": "Tea & Coffee",
+            "station": "Beverages",
+            "veg": true,
+            "available": true,
+            "description": "Rich aromatic hot cafe coffee.",
+            "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "Ready",
+      "paid": 0,
+      "time": "2026-12-29T07:26:43.213Z"
+    },
+    {
+      "id": 1045,
+      "table": 10,
+      "items": [
+        {
+          "food": {
+            "id": 45,
+            "name": "Schezwan Veg Fried Rice",
+            "price": 139,
+            "halfPrice": 139,
+            "fullPrice": 229,
+            "category": "Rice",
+            "station": "Wok & Rice",
+            "veg": true,
+            "available": true,
+            "description": "Spicy red chili-garlic toss",
+            "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 2,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 17,
+            "name": "Thick Cold Coffee",
+            "price": 80,
+            "category": "Tea & Coffee",
+            "station": "Beverages",
+            "veg": true,
+            "available": true,
+            "description": "Extra creamy, rich thick cold coffee shake.",
+            "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "Served",
+      "paid": 0,
+      "time": "2026-12-29T07:23:43.213Z"
+    },
+    {
+      "id": 1046,
+      "table": 11,
+      "items": [
+        {
+          "food": {
+            "id": 12,
+            "name": "Peri Peri Fries",
+            "price": 80,
+            "category": "Fries",
+            "station": "Fryer",
+            "veg": true,
+            "available": true,
+            "description": "Crispy fries tossed in fiery peri peri spice.",
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 13,
+            "name": "Tea",
+            "price": 15,
+            "category": "Tea & Coffee",
+            "station": "Beverages",
+            "veg": true,
+            "available": true,
+            "description": "Hot freshly brewed cutting chai.",
+            "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "New",
+      "paid": 0,
+      "time": "2026-12-29T07:20:43.213Z"
+    },
+    {
+      "id": 1047,
+      "table": 12,
+      "items": [
+        {
+          "food": {
+            "id": 3,
+            "name": "Vegetable Maggi",
+            "price": 70,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Loaded with crisp garden veggies & masala.",
+            "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 2,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 18,
+            "name": "Veg Manchow Soup",
+            "price": 89,
+            "halfPrice": 89,
+            "fullPrice": 149,
+            "category": "Soups",
+            "station": "Wok & Soup",
+            "veg": true,
+            "available": true,
+            "description": "Soy-garlic broth, finely diced veggies, crispy noodles",
+            "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "Preparing",
+      "paid": 0,
+      "time": "2026-12-29T07:17:43.213Z"
+    },
+    {
+      "id": 1050,
+      "table": 7,
+      "items": [
+        {
+          "food": {
+            "id": 5,
+            "name": "Cheese Maggi",
+            "price": 90,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter"
+          },
+          "qty": 2,
+          "note": "Extra cheese",
+          "prep": "Preparing"
+        },
+        {
+          "food": {
+            "id": 15,
+            "name": "Cold Coffee",
+            "price": 60,
+            "category": "Tea & Coffee",
+            "station": "Beverages"
+          },
+          "qty": 1,
+          "note": "",
+          "prep": "Preparing"
+        }
+      ],
+      "status": "Preparing",
+      "paid": 0,
+      "time": "2026-12-29T09:02:25.560Z"
+    },
+    {
+      "id": 1051,
+      "table": 1,
+      "items": [
+        {
+          "food": {
+            "id": 5,
+            "name": "Cheese Maggi",
+            "price": 90,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Creamy melted cheese over steaming masala Maggi.",
+            "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "New",
+      "paid": 0,
+      "time": "2026-12-30T06:14:30.841Z",
+      "visit": "f0676e80-7e76-4870-b798-892eb1134a6b"
+    },
+    {
+      "id": 1052,
+      "table": 1,
+      "items": [
+        {
+          "food": {
+            "id": 1,
+            "name": "Plain Maggi",
+            "price": 50,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Classic hot & comforting Maggi noodles.",
+            "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 2,
+            "name": "Masala Maggi",
+            "price": 60,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Extra spiced masala Maggi tossed fresh.",
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 2,
+            "name": "Masala Maggi",
+            "price": 60,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Extra spiced masala Maggi tossed fresh.",
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "food": {
+            "id": 2,
+            "name": "Masala Maggi",
+            "price": 60,
+            "category": "Maggi Specials",
+            "station": "Maggi Counter",
+            "veg": true,
+            "available": true,
+            "description": "Extra spiced masala Maggi tossed fresh.",
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+          },
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "status": "Completed",
+      "paid": 242,
+      "time": "2026-12-30T06:17:49.408Z",
+      "visit": "3da0f559-c4ad-4980-befc-a507378084be",
+      "paymentMethod": "UPI",
+      "cashPaid": 0
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "table": 8,
+      "type": "Water",
+      "status": "New",
+      "waiter": "Arjun Patel"
+    },
+    {
+      "id": 2,
+      "table": 12,
+      "type": "Bill",
+      "status": "New",
+      "waiter": "Priya Sharma"
+    },
+    {
+      "id": 1798611583193,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611584489,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611584930,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611585135,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611585307,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611585787,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611586096,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611587111,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611609196,
+      "table": 1,
+      "type": "Water",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611614441,
+      "table": 1,
+      "type": "Bill",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    },
+    {
+      "id": 1798611622984,
+      "table": 1,
+      "type": "Call Waiter",
+      "status": "New",
+      "waiter": "Arjun Patel",
+      "visit": "cd6a5c48-8add-44d7-8ac1-4e4a47706c23"
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "name": "Arjun Patel",
+      "role": "Waiter",
+      "email": "arjun@djcafe247.in",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "role": "Manager",
+      "email": "priya@djcafe247.in",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Rahul Singh",
+      "role": "Kitchen Staff",
+      "email": "rahul@djcafe247.in",
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "name": "Neha Gupta",
+      "role": "Cashier",
+      "email": "neha@djcafe247.in",
+      "status": "Active"
+    }
+  ],
+  "feedback": [
+    {
+      "rating": 5,
+      "comment": "Best Cheese Maggi & Cold Coffee in town! Great music and 24/7 vibes.",
+      "date": "12/29/2026"
+    },
+    {
+      "rating": 5,
+      "comment": "Triple Schezwan Chicken Noodles and Chilli Paneer were fire!",
+      "date": "12/29/2026"
+    }
+  ],
+  "settings": {
+    "Restaurant name": "DJ Cafe 24/7",
+    "Email": "hello@djcafe247.in",
+    "Phone": "+91 98765 43210",
+    "Address": "Indiranagar, Bengaluru",
+    "Tax rate": "5",
+    "Tagline": "Music & Coffee · Great Food · Good Vibes"
+  },
+  "permissions": {},
+  "grants": {},
+  "assignments": {},
+  "audit": [
+    {
+      "id": "d7bf4c29-b143-46d4-ae01-46d9a6041ab9",
+      "at": "2026-12-30T06:20:22.984Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "bc89c36e-a31f-4b75-aa4d-00c1af1824cd",
+      "at": "2026-12-30T06:20:14.441Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Bill"
+    },
+    {
+      "id": "5be7f209-3ee5-4b7c-a81f-34c5933aa31c",
+      "at": "2026-12-30T06:20:09.197Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Water"
+    },
+    {
+      "id": "880d648d-dbd6-4018-97e7-27884073ecfa",
+      "at": "2026-12-30T06:19:47.111Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "b1b739af-ceea-4d55-b96c-c2af61b385e6",
+      "at": "2026-12-30T06:19:46.096Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "3046f655-3abe-45c1-a604-302be75b60f8",
+      "at": "2026-12-30T06:19:45.787Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "0f2f2ca7-fd63-4820-aa8f-4fd5c1a1128d",
+      "at": "2026-12-30T06:19:45.308Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "84a4479a-a7c7-4731-b30a-b92f4f3af0a7",
+      "at": "2026-12-30T06:19:45.135Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "e5f6dd6d-5c96-40fd-9461-36a6f0176838",
+      "at": "2026-12-30T06:19:44.930Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "9e1f9f1c-bcc0-4b64-ace6-0194fa76d6ab",
+      "at": "2026-12-30T06:19:44.489Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "8c400a8c-75d9-4ada-9567-4ec485116fa6",
+      "at": "2026-12-30T06:19:43.195Z",
+      "actor": "Guest · Table 1 · cd6a5c48",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Requested service",
+      "target": "Indiranagar · Table 1 · Call Waiter"
+    },
+    {
+      "id": "294d9f45-ebb9-4671-a5fe-a9957b48d1ac",
+      "at": "2026-12-30T06:19:20.771Z",
+      "actor": "Guest · Table 1 · 3da0f559",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Closed guest preview",
+      "target": "Indiranagar · Table 1"
+    },
+    {
+      "id": "92ba20f6-9f9e-46b4-974f-3d7efcb32ed6",
+      "at": "2026-12-30T06:19:02.717Z",
+      "actor": "Guest · Table 1 · 3da0f559",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Issued receipt",
+      "target": "Indiranagar · Order #1052"
+    },
+    {
+      "id": "317a0ae8-653f-4e61-9e54-ecd4768f0119",
+      "at": "2026-12-30T06:18:39.828Z",
+      "actor": "Guest · Table 1 · 3da0f559",
+      "roles": [
+        "Guest"
+      ],
+      "action": "Recorded simulated payment",
+      "target": "Indiranagar · Order #1052 · ₹242 · UPI"
+    },
+    {
+      "id": "38b7d310-dfc9-4de3-aa28-092576ba9560",
+      "at": "2026-12-29T09:02:25.579Z",
+      "actor": "Kitchen Panel",
+      "roles": [
+        "Kitchen Staff"
+      ],
+      "action": "Kitchen updated order status",
+      "target": "Indiranagar · Order #1050 · New → Preparing"
+    },
+    {
+      "id": "c40c1e52-68c5-45e9-b7f8-4d39c59fe9a4",
+      "at": "2026-12-29T09:02:25.561Z",
+      "actor": "System",
+      "roles": [],
+      "action": "Placed order",
+      "target": "Indiranagar · Order #1050 · Table 7"
+    },
+    {
+      "id": "98412438-3188-4cad-a551-7ede2489fc67",
+      "at": "2026-12-29T07:32:43.315Z",
+      "actor": "Reset Test",
+      "roles": [
+        "Kitchen Staff"
+      ],
+      "action": "Kitchen updated order status",
+      "target": "Indiranagar · Order #1042 · New → New"
+    },
+    {
+      "id": "693e2749-0cd9-4f89-9ffe-0242d1d30c53",
+      "at": "2026-12-29T07:32:43.311Z",
+      "actor": "Chef Test",
+      "roles": [
+        "Kitchen Staff"
+      ],
+      "action": "Updated kitchen item",
+      "target": "Indiranagar · Order #1042 · Cheese Maggi → Preparing"
+    }
+  ],
+  "branchData": {
+    "Koramangala": {
+      "foods": [
+        {
+          "id": 1,
+          "name": "Plain Maggi",
+          "price": 50,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Classic hot & comforting Maggi noodles.",
+          "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 2,
+          "name": "Masala Maggi",
+          "price": 60,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Extra spiced masala Maggi tossed fresh.",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 3,
+          "name": "Vegetable Maggi",
+          "price": 70,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Loaded with crisp garden veggies & masala.",
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 4,
+          "name": "Egg Maggi",
+          "price": 80,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": false,
+          "available": true,
+          "description": "Scrambled egg tossed with signature masala Maggi.",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 5,
+          "name": "Cheese Maggi",
+          "price": 90,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Creamy melted cheese over steaming masala Maggi.",
+          "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 6,
+          "name": "Boiled Egg",
+          "price": 20,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Freshly boiled egg served with salt & pepper.",
+          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 7,
+          "name": "Omelette",
+          "price": 50,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Fluffy masala omelette cooked to order.",
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 8,
+          "name": "Half Fry",
+          "price": 50,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Sunny-side up half fry with cracked pepper.",
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 9,
+          "name": "Egg Bhurji",
+          "price": 80,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Spicy Indian-style scrambled eggs with onions & herbs.",
+          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 10,
+          "name": "Single Pav",
+          "price": 5,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": true,
+          "available": true,
+          "description": "Soft butter-toasted pav.",
+          "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 11,
+          "name": "Salted Fries",
+          "price": 70,
+          "category": "Fries",
+          "station": "Fryer",
+          "veg": true,
+          "available": true,
+          "description": "Golden crispy fries lightly dusted with sea salt.",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 12,
+          "name": "Peri Peri Fries",
+          "price": 80,
+          "category": "Fries",
+          "station": "Fryer",
+          "veg": true,
+          "available": true,
+          "description": "Crispy fries tossed in fiery peri peri spice.",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 13,
+          "name": "Tea",
+          "price": 15,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Hot freshly brewed cutting chai.",
+          "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 14,
+          "name": "Hot Coffee",
+          "price": 30,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Rich aromatic hot cafe coffee.",
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 15,
+          "name": "Cold Coffee",
+          "price": 60,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Chilled blended classic cold coffee.",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 16,
+          "name": "Cold Coffee with Ice Cream",
+          "price": 70,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 17,
+          "name": "Thick Cold Coffee",
+          "price": 80,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Extra creamy, rich thick cold coffee shake.",
+          "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 18,
+          "name": "Veg Manchow Soup",
+          "price": 89,
+          "halfPrice": 89,
+          "fullPrice": 149,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Soy-garlic broth, finely diced veggies, crispy noodles",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 19,
+          "name": "Hot & Sour Veg Soup",
+          "price": 99,
+          "halfPrice": 99,
+          "fullPrice": 159,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Tangy chili-vinegar broth, mushrooms, cabbage, tofu",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 20,
+          "name": "Sweet Corn Veg Soup",
+          "price": 89,
+          "halfPrice": 89,
+          "fullPrice": 149,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Velvety corn kernel broth, spring onions",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 21,
+          "name": "Lemon Coriander Soup",
+          "price": 99,
+          "halfPrice": 99,
+          "fullPrice": 159,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Light clear broth, fresh cilantro, bok choy, lime",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 22,
+          "name": "Chicken Manchow Soup",
+          "price": 109,
+          "halfPrice": 109,
+          "fullPrice": 179,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Hearty chicken soy-garlic broth topped with crispy noodles",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 23,
+          "name": "Hot & Sour Chicken Soup",
+          "price": 119,
+          "halfPrice": 119,
+          "fullPrice": 189,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Tangy spicy chicken soup with mushrooms & herbs",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 24,
+          "name": "Chicken Sweet Corn Soup",
+          "price": 109,
+          "halfPrice": 109,
+          "fullPrice": 179,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Classic velvety sweet corn soup with shredded chicken",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 25,
+          "name": "Lung Fung Chicken Soup",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 199,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Rich thick chicken broth with egg ribbons & veggies",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 26,
+          "name": "Veg Manchurian (Dry/Gravy)",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 219,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crispy veggie dumplings tossed in soy-garlic sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 27,
+          "name": "Chilli Paneer (Dry/Gravy)",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 28,
+          "name": "Crispy Chilli Baby Corn",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crunchy golden baby corn glazed in spicy garlic sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 29,
+          "name": "Veg Spring Rolls (2/4 pcs)",
+          "price": 119,
+          "halfPrice": 119,
+          "fullPrice": 199,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Golden crisp rolls stuffed with wok-tossed veggies",
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 30,
+          "name": "Honey Chilli Potato",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 209,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crispy potato fingers tossed in sweet & spicy sesame glaze",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 31,
+          "name": "Chicken Manchurian",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 259,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Juicy chicken bites in signature Indo-Chinese Manchurian sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 32,
+          "name": "Chilli Chicken (Dry/Gravy)",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Classic spicy chilli chicken with capsicum & spring onions",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 33,
+          "name": "Chicken 65 / Dragon Chicken",
+          "price": 179,
+          "halfPrice": 179,
+          "fullPrice": 289,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Fiery wok-tossed chicken strips with cashews & red chillies",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 34,
+          "name": "Chicken Lollipop (3/6 pcs)",
+          "price": 189,
+          "halfPrice": 189,
+          "fullPrice": 309,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Crispy spiced chicken drumettes served with Schezwan dip",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 35,
+          "name": "Chicken Spring Rolls",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Crispy spring rolls filled with savoury spiced chicken",
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 36,
+          "name": "Veg Hakka Noodles",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 219,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Classic wok-tossed julienned veggies & light soy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 37,
+          "name": "Schezwan Veg Noodles",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Fiery house chili paste, toasted garlic",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 38,
+          "name": "Burnt Garlic Veg Noodles",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Fragrant golden garlic oil, scallions",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 39,
+          "name": "Triple Schezwan Veg Noodles",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 289,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Noodles, fried rice, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 40,
+          "name": "Egg Hakka Noodles",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Wok-tossed noodles with egg, veggies & soy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 41,
+          "name": "Chicken Hakka Noodles",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 269,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Street-style wok-tossed chicken Hakka noodles",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 42,
+          "name": "Schezwan Chicken Noodles",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 289,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Chicken noodles tossed in fiery house Schezwan sauce",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 43,
+          "name": "Triple Schezwan Chicken Noodles",
+          "price": 199,
+          "halfPrice": 199,
+          "fullPrice": 329,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Chicken noodles, fried rice, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 44,
+          "name": "Veg Fried Rice",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 209,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Long-grain rice, fine diced veggies, scallions",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 45,
+          "name": "Schezwan Veg Fried Rice",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Spicy red chili-garlic toss",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 46,
+          "name": "Burnt Garlic Veg Fried Rice",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Aromatic garlic-infused rice",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 47,
+          "name": "Triple Schezwan Veg Rice",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Fried rice, noodles, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 48,
+          "name": "Egg Fried Rice",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Wok-tossed long-grain rice with scrambled egg",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 49,
+          "name": "Chicken Fried Rice",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 259,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Classic chicken fried rice with spring onions",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 50,
+          "name": "Schezwan Chicken Fried Rice",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Spicy red chili-garlic chicken fried rice",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 51,
+          "name": "Triple Schezwan Chicken Rice",
+          "price": 189,
+          "halfPrice": 189,
+          "fullPrice": 319,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Fried rice, noodles, crispy bits & chicken gravy",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        }
+      ],
+      "tables": [
+        {
+          "id": 101,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 102,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 103,
+          "seats": 4,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 104,
+          "seats": 6,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 105,
+          "seats": 4,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 106,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 107,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 108,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 109,
+          "seats": 4,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 110,
+          "seats": 6,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 111,
+          "seats": 4,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 112,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 113,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 114,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 115,
+          "seats": 4,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 116,
+          "seats": 6,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        }
+      ],
+      "orders": [
+        {
+          "id": 2010,
+          "table": 101,
+          "items": [
+            {
+              "food": {
+                "id": 5,
+                "name": "Cheese Maggi",
+                "price": 90,
+                "category": "Maggi Specials",
+                "station": "Maggi Counter",
+                "veg": true,
+                "available": true,
+                "description": "Creamy melted cheese over steaming masala Maggi.",
+                "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            },
+            {
+              "food": {
+                "id": 15,
+                "name": "Cold Coffee",
+                "price": 60,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Chilled blended classic cold coffee.",
+                "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            }
+          ],
+          "status": "Completed",
+          "paid": 315,
+          "time": "2026-12-29T07:32:43.204Z",
+          "paymentMethod": "UPI"
+        },
+        {
+          "id": 2011,
+          "table": 102,
+          "items": [
+            {
+              "food": {
+                "id": 27,
+                "name": "Chilli Paneer (Dry/Gravy)",
+                "price": 149,
+                "halfPrice": 149,
+                "fullPrice": 249,
+                "category": "Starters",
+                "station": "Wok & Starters",
+                "veg": true,
+                "available": true,
+                "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+                "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": "Extra spicy, please"
+            },
+            {
+              "food": {
+                "id": 16,
+                "name": "Cold Coffee with Ice Cream",
+                "price": 70,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+                "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            }
+          ],
+          "status": "Preparing",
+          "paid": 0,
+          "time": "2026-12-29T07:29:43.213Z"
+        },
+        {
+          "id": 2012,
+          "table": 103,
+          "items": [
+            {
+              "food": {
+                "id": 37,
+                "name": "Schezwan Veg Noodles",
+                "price": 139,
+                "halfPrice": 139,
+                "fullPrice": 239,
+                "category": "Noodles",
+                "station": "Wok & Noodles",
+                "veg": true,
+                "available": true,
+                "description": "Fiery house chili paste, toasted garlic",
+                "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            },
+            {
+              "food": {
+                "id": 14,
+                "name": "Hot Coffee",
+                "price": 30,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Rich aromatic hot cafe coffee.",
+                "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            }
+          ],
+          "status": "Completed",
+          "paid": 355,
+          "time": "2026-12-29T07:26:43.213Z",
+          "paymentMethod": "UPI"
+        },
+        {
+          "id": 2013,
+          "table": 104,
+          "items": [
+            {
+              "food": {
+                "id": 45,
+                "name": "Schezwan Veg Fried Rice",
+                "price": 139,
+                "halfPrice": 139,
+                "fullPrice": 229,
+                "category": "Rice",
+                "station": "Wok & Rice",
+                "veg": true,
+                "available": true,
+                "description": "Spicy red chili-garlic toss",
+                "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            },
+            {
+              "food": {
+                "id": 17,
+                "name": "Thick Cold Coffee",
+                "price": 80,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Extra creamy, rich thick cold coffee shake.",
+                "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 2,
+              "note": ""
+            }
+          ],
+          "status": "Served",
+          "paid": 0,
+          "time": "2026-12-29T07:23:43.213Z"
+        }
+      ],
+      "requests": [],
+      "feedback": [],
+      "staff": [
+        {
+          "id": -1,
+          "name": "Meera Rao",
+          "role": "Branch Admin",
+          "email": "meera@djcafe247.in",
+          "status": "Active"
+        }
+      ],
+      "settings": {
+        "Restaurant name": "DJ Cafe 24/7",
+        "Email": "hello@djcafe247.in",
+        "Phone": "+91 98765 43210",
+        "Address": "Koramangala, Bengaluru",
+        "Tax rate": "5",
+        "Tagline": "Music & Coffee · Great Food · Good Vibes"
+      }
+    },
+    "Whitefield": {
+      "foods": [
+        {
+          "id": 1,
+          "name": "Plain Maggi",
+          "price": 50,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Classic hot & comforting Maggi noodles.",
+          "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 2,
+          "name": "Masala Maggi",
+          "price": 60,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Extra spiced masala Maggi tossed fresh.",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 3,
+          "name": "Vegetable Maggi",
+          "price": 70,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Loaded with crisp garden veggies & masala.",
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 4,
+          "name": "Egg Maggi",
+          "price": 80,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": false,
+          "available": true,
+          "description": "Scrambled egg tossed with signature masala Maggi.",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 5,
+          "name": "Cheese Maggi",
+          "price": 90,
+          "category": "Maggi Specials",
+          "station": "Maggi Counter",
+          "veg": true,
+          "available": true,
+          "description": "Creamy melted cheese over steaming masala Maggi.",
+          "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 6,
+          "name": "Boiled Egg",
+          "price": 20,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Freshly boiled egg served with salt & pepper.",
+          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 7,
+          "name": "Omelette",
+          "price": 50,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Fluffy masala omelette cooked to order.",
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 8,
+          "name": "Half Fry",
+          "price": 50,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Sunny-side up half fry with cracked pepper.",
+          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 9,
+          "name": "Egg Bhurji",
+          "price": 80,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": false,
+          "available": true,
+          "description": "Spicy Indian-style scrambled eggs with onions & herbs.",
+          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 10,
+          "name": "Single Pav",
+          "price": 5,
+          "category": "Eggs & Sides",
+          "station": "Hot Kitchen",
+          "veg": true,
+          "available": true,
+          "description": "Soft butter-toasted pav.",
+          "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 11,
+          "name": "Salted Fries",
+          "price": 70,
+          "category": "Fries",
+          "station": "Fryer",
+          "veg": true,
+          "available": true,
+          "description": "Golden crispy fries lightly dusted with sea salt.",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 12,
+          "name": "Peri Peri Fries",
+          "price": 80,
+          "category": "Fries",
+          "station": "Fryer",
+          "veg": true,
+          "available": true,
+          "description": "Crispy fries tossed in fiery peri peri spice.",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 13,
+          "name": "Tea",
+          "price": 15,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Hot freshly brewed cutting chai.",
+          "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 14,
+          "name": "Hot Coffee",
+          "price": 30,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Rich aromatic hot cafe coffee.",
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 15,
+          "name": "Cold Coffee",
+          "price": 60,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Chilled blended classic cold coffee.",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 16,
+          "name": "Cold Coffee with Ice Cream",
+          "price": 70,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 17,
+          "name": "Thick Cold Coffee",
+          "price": 80,
+          "category": "Tea & Coffee",
+          "station": "Beverages",
+          "veg": true,
+          "available": true,
+          "description": "Extra creamy, rich thick cold coffee shake.",
+          "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 18,
+          "name": "Veg Manchow Soup",
+          "price": 89,
+          "halfPrice": 89,
+          "fullPrice": 149,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Soy-garlic broth, finely diced veggies, crispy noodles",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 19,
+          "name": "Hot & Sour Veg Soup",
+          "price": 99,
+          "halfPrice": 99,
+          "fullPrice": 159,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Tangy chili-vinegar broth, mushrooms, cabbage, tofu",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 20,
+          "name": "Sweet Corn Veg Soup",
+          "price": 89,
+          "halfPrice": 89,
+          "fullPrice": 149,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Velvety corn kernel broth, spring onions",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 21,
+          "name": "Lemon Coriander Soup",
+          "price": 99,
+          "halfPrice": 99,
+          "fullPrice": 159,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": true,
+          "available": true,
+          "description": "Light clear broth, fresh cilantro, bok choy, lime",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 22,
+          "name": "Chicken Manchow Soup",
+          "price": 109,
+          "halfPrice": 109,
+          "fullPrice": 179,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Hearty chicken soy-garlic broth topped with crispy noodles",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 23,
+          "name": "Hot & Sour Chicken Soup",
+          "price": 119,
+          "halfPrice": 119,
+          "fullPrice": 189,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Tangy spicy chicken soup with mushrooms & herbs",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 24,
+          "name": "Chicken Sweet Corn Soup",
+          "price": 109,
+          "halfPrice": 109,
+          "fullPrice": 179,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Classic velvety sweet corn soup with shredded chicken",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 25,
+          "name": "Lung Fung Chicken Soup",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 199,
+          "category": "Soups",
+          "station": "Wok & Soup",
+          "veg": false,
+          "available": true,
+          "description": "Rich thick chicken broth with egg ribbons & veggies",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 26,
+          "name": "Veg Manchurian (Dry/Gravy)",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 219,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crispy veggie dumplings tossed in soy-garlic sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 27,
+          "name": "Chilli Paneer (Dry/Gravy)",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 28,
+          "name": "Crispy Chilli Baby Corn",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crunchy golden baby corn glazed in spicy garlic sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 29,
+          "name": "Veg Spring Rolls (2/4 pcs)",
+          "price": 119,
+          "halfPrice": 119,
+          "fullPrice": 199,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Golden crisp rolls stuffed with wok-tossed veggies",
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 30,
+          "name": "Honey Chilli Potato",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 209,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": true,
+          "available": true,
+          "description": "Crispy potato fingers tossed in sweet & spicy sesame glaze",
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 31,
+          "name": "Chicken Manchurian",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 259,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Juicy chicken bites in signature Indo-Chinese Manchurian sauce",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 32,
+          "name": "Chilli Chicken (Dry/Gravy)",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Classic spicy chilli chicken with capsicum & spring onions",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 33,
+          "name": "Chicken 65 / Dragon Chicken",
+          "price": 179,
+          "halfPrice": 179,
+          "fullPrice": 289,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Fiery wok-tossed chicken strips with cashews & red chillies",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 34,
+          "name": "Chicken Lollipop (3/6 pcs)",
+          "price": 189,
+          "halfPrice": 189,
+          "fullPrice": 309,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Crispy spiced chicken drumettes served with Schezwan dip",
+          "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 35,
+          "name": "Chicken Spring Rolls",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Starters",
+          "station": "Wok & Starters",
+          "veg": false,
+          "available": true,
+          "description": "Crispy spring rolls filled with savoury spiced chicken",
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 36,
+          "name": "Veg Hakka Noodles",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 219,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Classic wok-tossed julienned veggies & light soy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 37,
+          "name": "Schezwan Veg Noodles",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Fiery house chili paste, toasted garlic",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 38,
+          "name": "Burnt Garlic Veg Noodles",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Fragrant golden garlic oil, scallions",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 39,
+          "name": "Triple Schezwan Veg Noodles",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 289,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": true,
+          "available": true,
+          "description": "Noodles, fried rice, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 40,
+          "name": "Egg Hakka Noodles",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 239,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Wok-tossed noodles with egg, veggies & soy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 41,
+          "name": "Chicken Hakka Noodles",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 269,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Street-style wok-tossed chicken Hakka noodles",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 42,
+          "name": "Schezwan Chicken Noodles",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 289,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Chicken noodles tossed in fiery house Schezwan sauce",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 43,
+          "name": "Triple Schezwan Chicken Noodles",
+          "price": 199,
+          "halfPrice": 199,
+          "fullPrice": 329,
+          "category": "Noodles",
+          "station": "Wok & Noodles",
+          "veg": false,
+          "available": true,
+          "description": "Chicken noodles, fried rice, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 44,
+          "name": "Veg Fried Rice",
+          "price": 129,
+          "halfPrice": 129,
+          "fullPrice": 209,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Long-grain rice, fine diced veggies, scallions",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 45,
+          "name": "Schezwan Veg Fried Rice",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Spicy red chili-garlic toss",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 46,
+          "name": "Burnt Garlic Veg Fried Rice",
+          "price": 149,
+          "halfPrice": 149,
+          "fullPrice": 249,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Aromatic garlic-infused rice",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 47,
+          "name": "Triple Schezwan Veg Rice",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": true,
+          "available": true,
+          "description": "Fried rice, noodles, crispy bits & gravy",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 48,
+          "name": "Egg Fried Rice",
+          "price": 139,
+          "halfPrice": 139,
+          "fullPrice": 229,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Wok-tossed long-grain rice with scrambled egg",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 49,
+          "name": "Chicken Fried Rice",
+          "price": 159,
+          "halfPrice": 159,
+          "fullPrice": 259,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Classic chicken fried rice with spring onions",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 50,
+          "name": "Schezwan Chicken Fried Rice",
+          "price": 169,
+          "halfPrice": 169,
+          "fullPrice": 279,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Spicy red chili-garlic chicken fried rice",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        },
+        {
+          "id": 51,
+          "name": "Triple Schezwan Chicken Rice",
+          "price": 189,
+          "halfPrice": 189,
+          "fullPrice": 319,
+          "category": "Rice",
+          "station": "Wok & Rice",
+          "veg": false,
+          "available": true,
+          "description": "Fried rice, noodles, crispy bits & chicken gravy",
+          "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80"
+        }
+      ],
+      "tables": [
+        {
+          "id": 201,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 202,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 203,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 204,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 205,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 206,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 207,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 208,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 209,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 210,
+          "seats": 6,
+          "status": "Dining",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 211,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        },
+        {
+          "id": 212,
+          "seats": 4,
+          "status": "Available",
+          "waiter": "Unassigned",
+          "floor": "Ground Floor"
+        }
+      ],
+      "orders": [
+        {
+          "id": 2110,
+          "table": 201,
+          "items": [
+            {
+              "food": {
+                "id": 5,
+                "name": "Cheese Maggi",
+                "price": 90,
+                "category": "Maggi Specials",
+                "station": "Maggi Counter",
+                "veg": true,
+                "available": true,
+                "description": "Creamy melted cheese over steaming masala Maggi.",
+                "image": "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            },
+            {
+              "food": {
+                "id": 15,
+                "name": "Cold Coffee",
+                "price": 60,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Chilled blended classic cold coffee.",
+                "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            }
+          ],
+          "status": "Completed",
+          "paid": 473,
+          "time": "2026-12-29T07:32:43.204Z",
+          "paymentMethod": "UPI"
+        },
+        {
+          "id": 2111,
+          "table": 202,
+          "items": [
+            {
+              "food": {
+                "id": 27,
+                "name": "Chilli Paneer (Dry/Gravy)",
+                "price": 149,
+                "halfPrice": 149,
+                "fullPrice": 249,
+                "category": "Starters",
+                "station": "Wok & Starters",
+                "veg": true,
+                "available": true,
+                "description": "Wok-tossed cottage cheese with peppers & chilli sauce",
+                "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 4,
+              "note": "Extra spicy, please"
+            },
+            {
+              "food": {
+                "id": 16,
+                "name": "Cold Coffee with Ice Cream",
+                "price": 70,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Classic cold coffee topped with a scoop of vanilla ice cream.",
+                "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            }
+          ],
+          "status": "Preparing",
+          "paid": 0,
+          "time": "2026-12-29T07:29:43.213Z"
+        },
+        {
+          "id": 2112,
+          "table": 203,
+          "items": [
+            {
+              "food": {
+                "id": 37,
+                "name": "Schezwan Veg Noodles",
+                "price": 139,
+                "halfPrice": 139,
+                "fullPrice": 239,
+                "category": "Noodles",
+                "station": "Wok & Noodles",
+                "veg": true,
+                "available": true,
+                "description": "Fiery house chili paste, toasted garlic",
+                "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            },
+            {
+              "food": {
+                "id": 14,
+                "name": "Hot Coffee",
+                "price": 30,
+                "category": "Tea & Coffee",
+                "station": "Beverages",
+                "veg": true,
+                "available": true,
+                "description": "Rich aromatic hot cafe coffee.",
+                "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+              },
+              "qty": 3,
+              "note": ""
+            }
+          ],
+          "status": "Completed",
+          "paid": 532,
+          "time": "2026-12-29T07:26:43.213Z",
+          "paymentMethod": "UPI"
+        }
+      ],
+      "requests": [],
+      "feedback": [],
+      "staff": [],
+      "settings": {
+        "Restaurant name": "DJ Cafe 24/7",
+        "Email": "hello@djcafe247.in",
+        "Phone": "+91 98765 43210",
+        "Address": "Whitefield, Bengaluru",
+        "Tax rate": "5",
+        "Tagline": "Music & Coffee · Great Food · Good Vibes"
+      }
+    }
+  }
+}

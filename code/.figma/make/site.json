@@ -1,0 +1,11 @@
+{
+  "title": "Demo",
+  "description": "Manage restaurant operations, staff, orders, kitchen workflows, payments, and guest QR ordering in one platform built for smoother service and smarter decisions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
