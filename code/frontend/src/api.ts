@@ -1,3 +1,6 @@
+const API_BASE = String(import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+const apiUrl = (path: string) => `${API_BASE}${path}`;
+
 export type ScanResult = {
   found: boolean;
   tableNo: number;
@@ -31,7 +34,7 @@ export type NetworkInfo = {
 
 export async function fetchNetworkInfo(): Promise<NetworkInfo | null> {
   try {
-    const res = await fetch('/api/network-info');
+    const res = await fetch(apiUrl('/api/network-info'));
     if (!res.ok) return null;
     return (await res.json()) as NetworkInfo;
   } catch {
@@ -41,7 +44,7 @@ export async function fetchNetworkInfo(): Promise<NetworkInfo | null> {
 
 export async function checkBackendHealth(): Promise<boolean> {
   try {
-    const res = await fetch('/api/health');
+    const res = await fetch(apiUrl('/api/health'));
     return res.ok;
   } catch {
     return false;
@@ -50,7 +53,7 @@ export async function checkBackendHealth(): Promise<boolean> {
 
 export async function fetchBackendState<T>(): Promise<T | null> {
   try {
-    const res = await fetch('/api/state');
+    const res = await fetch(apiUrl('/api/state'));
     if (!res.ok) return null;
     return (await res.json()) as T;
   } catch {
@@ -60,7 +63,7 @@ export async function fetchBackendState<T>(): Promise<T | null> {
 
 export async function saveBackendState<T>(state: T): Promise<boolean> {
   try {
-    const res = await fetch('/api/state', {
+    const res = await fetch(apiUrl('/api/state'), {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(state),
@@ -76,7 +79,7 @@ export async function scanTableCode(
   source: 'camera' | 'manual' | 'upload',
   branch: string
 ): Promise<ScanResult> {
-  const res = await fetch('/api/scan', {
+  const res = await fetch(apiUrl('/api/scan'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ code, source, branch }),
@@ -89,7 +92,7 @@ export async function scanTableCode(
 }
 
 export async function createTableInBackend(payload: AddTablePayload) {
-  const res = await fetch('/api/tables', {
+  const res = await fetch(apiUrl('/api/tables'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -135,13 +138,13 @@ export type KitchenResponse = {
 
 export async function fetchKitchenTickets(branch: string, station = 'All'): Promise<KitchenResponse> {
   const params = new URLSearchParams({ branch, station });
-  const res = await fetch(`/api/kitchen/tickets?${params.toString()}`);
+  const res = await fetch(apiUrl(`/api/kitchen/tickets?${params.toString()}`));
   if (!res.ok) throw new Error('Failed to load kitchen tickets');
   return (await res.json()) as KitchenResponse;
 }
 
 export async function updateKitchenOrderStatus(id: number, status: string, branch: string, actor?: string) {
-  const res = await fetch(`/api/kitchen/orders/${id}/status`, {
+  const res = await fetch(apiUrl(`/api/kitchen/orders/${id}/status`), {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ status, branch, actor }),
@@ -158,7 +161,7 @@ export async function updateKitchenItemPrep(
   branch: string,
   actor?: string
 ) {
-  const res = await fetch(`/api/kitchen/orders/${orderId}/items/${itemIndex}`, {
+  const res = await fetch(apiUrl(`/api/kitchen/orders/${orderId}/items/${itemIndex}`), {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ prep, branch, actor }),
@@ -222,13 +225,13 @@ export type AdminOverview = {
 };
 
 export async function fetchAdminOverview(branch: string): Promise<AdminOverview> {
-  const res = await fetch(`/api/admin/overview?branch=${encodeURIComponent(branch)}`);
+  const res = await fetch(apiUrl(`/api/admin/overview?branch=${encodeURIComponent(branch)}`));
   if (!res.ok) throw new Error('Failed to load admin overview');
   return (await res.json()) as AdminOverview;
 }
 
 export async function toggleMenuItemAvailability(id: number, available: boolean, branch: string) {
-  const res = await fetch(`/api/menu/${id}`, {
+  const res = await fetch(apiUrl(`/api/menu/${id}`), {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ available, branch }),
@@ -246,7 +249,7 @@ export async function addMenuItemApi(payload: {
   veg?: boolean;
   description?: string;
 }) {
-  const res = await fetch('/api/menu', {
+  const res = await fetch(apiUrl('/api/menu'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -257,13 +260,13 @@ export async function addMenuItemApi(payload: {
 }
 
 export async function deleteMenuItemApi(id: number, branch: string) {
-  const res = await fetch(`/api/menu/${id}?branch=${encodeURIComponent(branch)}`, { method: 'DELETE' });
+  const res = await fetch(apiUrl(`/api/menu/${id}?branch=${encodeURIComponent(branch)}`), { method: 'DELETE' });
   if (!res.ok) throw new Error('Failed to delete menu item');
   return res.json();
 }
 
 export async function recordOrderPaymentApi(id: number, branch: string, method: string, amount?: number) {
-  const res = await fetch(`/api/orders/${id}/payment`, {
+  const res = await fetch(apiUrl(`/api/orders/${id}/payment`), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ branch, method, ...(amount !== undefined ? { amount } : {}) }),
@@ -274,7 +277,7 @@ export async function recordOrderPaymentApi(id: number, branch: string, method: 
 }
 
 export async function updateServiceRequestApi(id: number, status: string, branch: string) {
-  const res = await fetch(`/api/admin/requests/${id}`, {
+  const res = await fetch(apiUrl(`/api/admin/requests/${id}`), {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ status, branch }),
@@ -284,7 +287,7 @@ export async function updateServiceRequestApi(id: number, status: string, branch
 }
 
 export async function addStaffApi(payload: { name: string; email: string; role: string; branch: string }) {
-  const res = await fetch('/api/admin/staff', {
+  const res = await fetch(apiUrl('/api/admin/staff'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
@@ -295,13 +298,13 @@ export async function addStaffApi(payload: { name: string; email: string; role: 
 }
 
 export async function deleteStaffApi(id: number, branch: string) {
-  const res = await fetch(`/api/admin/staff/${id}?branch=${encodeURIComponent(branch)}`, { method: 'DELETE' });
+  const res = await fetch(apiUrl(`/api/admin/staff/${id}?branch=${encodeURIComponent(branch)}`), { method: 'DELETE' });
   if (!res.ok) throw new Error('Failed to remove staff');
   return res.json();
 }
 
 export async function saveSettingsApi(settings: Record<string, string>, branch: string) {
-  const res = await fetch('/api/admin/settings', {
+  const res = await fetch(apiUrl('/api/admin/settings'), {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ settings, branch }),
@@ -316,7 +319,7 @@ export async function placeOrderApi(payload: {
   branch: string;
   visit?: string;
 }) {
-  const res = await fetch('/api/orders', {
+  const res = await fetch(apiUrl('/api/orders'), {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
