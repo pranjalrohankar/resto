@@ -38,6 +38,17 @@ app.use('/uploads', express.static(uploadsDir));
 const asyncHandler = (fn) => (req, res, next) =>
   Promise.resolve(fn(req, res, next)).catch(next);
 
+// Root status route
+app.get('/', (_req, res) => {
+  res.json({
+    ok: true,
+    service: 'djcafe247-backend',
+    dbMode: getDbMode(),
+    health: '/api/health',
+    dbHealth: '/api/db/health',
+  });
+});
+
 // Health & Database status
 app.get(
   '/api/health',
